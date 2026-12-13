@@ -1,0 +1,38 @@
+[
+  {
+    "pair": "A vs B",
+    "lead": "2800/561",
+    "influence_size": "456000/34969",
+    "linear_minimum": "67600/104907",
+    "raw_minimum": "400/813",
+    "usable": 1000,
+    "c": 1.66593937,
+    "se": 0.1963479,
+    "direct_lower": -2.9953693,
+    "paired_lower": -0.48103286,
+    "refined_lower": -0.29949383,
+    "bracket": [
+      0.16490121,
+      0.16490122
+    ],
+    "supported_positive": true
+  },
+  {
+    "pair": "A' vs B",
+    "lead": "2800/561",
+    "influence_size": "456000/34969",
+    "linear_minimum": "67600/104907",
+    "raw_minimum": "-185/542",
+    "usable": 1000,
+    "c": 1.68172036,
+    "se": 0.26749915,
+    "direct_lower": -5.94360969,
+    "paired_lower": -4.11964315,
+    "refined_lower": -2.33837277,
+    "bracket": [
+      -0.79118719,
+      -0.79118718
+    ],
+    "supported_positive": false
+  }
+]

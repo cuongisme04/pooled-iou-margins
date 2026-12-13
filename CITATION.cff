@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the software version used in your analysis."
+type: software
+title: "Certifying Pooled IoU Margins under Bounded Reweighting"
+authors:
+  - family-names: Tran
+    given-names: Trong Cuong
+  - family-names: Tran
+    given-names: Binh Minh
+version: "1.0.0"
+repository-code: "https://github.com/cuongisme04/pooled-iou-margins"
+url: "https://github.com/cuongisme04/pooled-iou-margins/releases/tag/v1.0.0"

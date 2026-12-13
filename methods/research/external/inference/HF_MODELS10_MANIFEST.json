@@ -1,0 +1,222 @@
+{
+ "nvidia/segformer-b0-finetuned-cityscapes-1024-1024": {
+  "revision": "21b3847fae21ddee674abd31129307b6a1235bd9",
+  "files": [
+   {
+    "path": "config.json",
+    "bytes": 1680,
+    "sha256": "649ba4afbaa11ee730b14ad5e31bd50f2e2d5be661a291e31a91512510dba8d9"
+   },
+   {
+    "path": "preprocessor_config.json",
+    "bytes": 272,
+    "sha256": "d96ab2cb112985c19d5ea32f1d1f2369104fc78b1379f5ce26e33ca8646202a7"
+   },
+   {
+    "path": "pytorch_model.bin",
+    "bytes": 14957601,
+    "sha256": "027ed78d8ff9c535df5a66361c92b9673cca3cb923cbeb8c5802385b6b93194c"
+   }
+  ]
+ },
+ "nvidia/segformer-b1-finetuned-cityscapes-1024-1024": {
+  "revision": "ec86afeba68e656629ccf47e0c8d2902f964917b",
+  "files": [
+   {
+    "path": "config.json",
+    "bytes": 1681,
+    "sha256": "967a4a40a37783615f4e6767e6c2669ce8fae67411e6a8eda2426b0d9c536e23"
+   },
+   {
+    "path": "preprocessor_config.json",
+    "bytes": 273,
+    "sha256": "697d92c83640ee381065f575ebdaef42d00d44483a827b92265026c0173dcbbf"
+   },
+   {
+    "path": "pytorch_model.bin",
+    "bytes": 54810145,
+    "sha256": "9a7c40538e41d92f93ad6501d54e6333833a1d96bda7b0906c7255240e927832"
+   }
+  ]
+ },
+ "nvidia/segformer-b2-finetuned-cityscapes-1024-1024": {
+  "revision": "d633b2072669ca68d8f8e309de9b52bfdbf6bf72",
+  "files": [
+   {
+    "path": "config.json",
+    "bytes": 1681,
+    "sha256": "3bafe3a84c87270732bb383f6ef33801d1cd441907da8cedc2c8a4986276945d"
+   },
+   {
+    "path": "preprocessor_config.json",
+    "bytes": 272,
+    "sha256": "d96ab2cb112985c19d5ea32f1d1f2369104fc78b1379f5ce26e33ca8646202a7"
+   },
+   {
+    "path": "pytorch_model.bin",
+    "bytes": 109597961,
+    "sha256": "584d72ace8c17c5683c198e1a4c3eda2e1026bafc02711ac5e5a4dc097bd05fe"
+   }
+  ]
+ },
+ "nvidia/segformer-b3-finetuned-cityscapes-1024-1024": {
+  "revision": "7fd6d07f04d2511d4efd22e0fd99c004555433b6",
+  "files": [
+   {
+    "path": "config.json",
+    "bytes": 1682,
+    "sha256": "83a272be23218b57a9cc7f5b034f4aa888362b5809097b8321a4154e650b1cd5"
+   },
+   {
+    "path": "preprocessor_config.json",
+    "bytes": 272,
+    "sha256": "d96ab2cb112985c19d5ea32f1d1f2369104fc78b1379f5ce26e33ca8646202a7"
+   },
+   {
+    "path": "pytorch_model.bin",
+    "bytes": 189204985,
+    "sha256": "4b3916b8781255eaa6b596be75eb4610001e2ff18083a4aa897539e1d1f41f3f"
+   }
+  ]
+ },
+ "nvidia/segformer-b4-finetuned-cityscapes-1024-1024": {
+  "revision": "9c9bb743f6c9e271a1d2a606296eafa9e2abddba",
+  "files": [
+   {
+    "path": "config.json",
+    "bytes": 1682,
+    "sha256": "1c6e382108dd8f280593fbbd26e12228f226252a300d623885f5b8b941628136"
+   },
+   {
+    "path": "preprocessor_config.json",
+    "bytes": 272,
+    "sha256": "d96ab2cb112985c19d5ea32f1d1f2369104fc78b1379f5ce26e33ca8646202a7"
+   },
+   {
+    "path": "pytorch_model.bin",
+    "bytes": 256399421,
+    "sha256": "512d551271262a71a3f2576b567dd7369b710cedbaaef3b4cb1428d364c638d4"
+   }
+  ]
+ },
+ "nvidia/segformer-b5-finetuned-cityscapes-1024-1024": {
+  "revision": "2c6f153e4c23c229e2fa2b188eb250607e030cd8",
+  "files": [
+   {
+    "path": "config.json",
+    "bytes": 1682,
+    "sha256": "ae4f8cf860df088dc5565a45dd8b309b140bfc6a14ac51f403a4bc6b1e992b24"
+   },
+   {
+    "path": "preprocessor_config.json",
+    "bytes": 273,
+    "sha256": "697d92c83640ee381065f575ebdaef42d00d44483a827b92265026c0173dcbbf"
+   },
+   {
+    "path": "pytorch_model.bin",
+    "bytes": 338896453,
+    "sha256": "bdefc7b5bf4b548d347e6bcbe3ab1a0ff4370047211ae9e56c9e53dfb1f78033"
+   }
+  ]
+ },
+ "facebook/mask2former-swin-tiny-cityscapes-semantic": {
+  "revision": "01a04783d1e2981b13cf5aace8cd87774012de27",
+  "files": [
+   {
+    "path": "config.json",
+    "bytes": 77331,
+    "sha256": "3fec5bdc33a941fe7a9a06d8c8cd2e8cb64a09ff0f2b9f47de395274cfdbf80a"
+   },
+   {
+    "path": "model.safetensors",
+    "bytes": 189935216,
+    "sha256": "489e8dcd9b46f991ba0daa00a9dc3d780094168937dad3ff3a1c0dd884664754"
+   },
+   {
+    "path": "preprocessor_config.json",
+    "bytes": 537,
+    "sha256": "98ca5faae0c936507c0e6888d85a08ae8ed2e96a853787275e125c63a212e9b0"
+   }
+  ]
+ },
+ "facebook/mask2former-swin-small-cityscapes-semantic": {
+  "revision": "91281d0492f2175fc409c66a231bc2ff9c4ebaf0",
+  "files": [
+   {
+    "path": "config.json",
+    "bytes": 77332,
+    "sha256": "0d539faff55bcbd57451dd0128e054c528eb20b896ea543b52ef28722272262c"
+   },
+   {
+    "path": "model.safetensors",
+    "bytes": 275471056,
+    "sha256": "4a3c78ef62be0b5d777d2387965e079db9f7cd0448d59e038b5991f135bf7dd5"
+   },
+   {
+    "path": "preprocessor_config.json",
+    "bytes": 537,
+    "sha256": "98ca5faae0c936507c0e6888d85a08ae8ed2e96a853787275e125c63a212e9b0"
+   }
+  ]
+ },
+ "facebook/mask2former-swin-large-cityscapes-semantic": {
+  "revision": "062c2c0cf95dd6080a50b56ffc1fe2ad2d63513e",
+  "files": [
+   {
+    "path": "config.json",
+    "bytes": 77336,
+    "sha256": "990bc387c6f8ab1582749380cdb2be1503e300ab0a45c0325f3fb5adf7f810af"
+   },
+   {
+    "path": "model.safetensors",
+    "bytes": 865916864,
+    "sha256": "60cfeba7f6e0294d8af9b89418b47225694201a783d0aca7b9d41e69f59180fd"
+   },
+   {
+    "path": "preprocessor_config.json",
+    "bytes": 537,
+    "sha256": "98ca5faae0c936507c0e6888d85a08ae8ed2e96a853787275e125c63a212e9b0"
+   }
+  ]
+ },
+ "shi-labs/oneformer_cityscapes_swin_large": {
+  "revision": "8ed649db2cc1756b8bc36f0cad00b0812e333027",
+  "files": [
+   {
+    "path": "config.json",
+    "bytes": 77742,
+    "sha256": "c6c9e5afa09a495e15b6fe5325f913b9efb68d0cd123c2f96dbd3b8da286bcb3"
+   },
+   {
+    "path": "merges.txt",
+    "bytes": 524619,
+    "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a"
+   },
+   {
+    "path": "preprocessor_config.json",
+    "bytes": 1525,
+    "sha256": "bebd71fdf01fe2ec94e4fb7edd5722fa9f5bf0cac8c6f0a382e0594e76a79146"
+   },
+   {
+    "path": "pytorch_model.bin",
+    "bytes": 879382349,
+    "sha256": "876855252aa674c7ad6e920c268d6722add811a927806372811faa724f19856c"
+   },
+   {
+    "path": "special_tokens_map.json",
+    "bytes": 472,
+    "sha256": "c4864a9376a8401918425bed71fc14fc0e81f9b59ec45c1cf96cccb2df508eac"
+   },
+   {
+    "path": "tokenizer_config.json",
+    "bytes": 812,
+    "sha256": "cc030e8362b18814d23cbaa9aa0eda2716d6fdd8c1ed669f82a659408961da13"
+   },
+   {
+    "path": "vocab.json",
+    "bytes": 1059962,
+    "sha256": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349"
+   }
+  ]
+ }
+}
