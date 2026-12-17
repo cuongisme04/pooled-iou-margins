@@ -1,0 +1,23 @@
+all P, equal, C 73 57 11
+bdd P, equal, C 31 12 2
+city P, equal, C 3 0 0
+coco P, equal, C 13 32 0
+muses P, equal, C 1 2 0
+voc P, equal, C 25 11 9
+bdd joint policy C, P, H -2.783898927573 -1.948378688333 -1.851996443791
+coco joint policy C, P, H -0.575107629856 0.218832447464 0.277581526738
+voc joint policy C, P, H 1.003226643337 1.264159545237 1.292011077041
+city joint policy C, P, H 0.14295222914 0.386315537309 0.389236021377
+Width >0 within [0,2] for P, C and width >=0.25 for P: 31 2 19
+cityframe 8 3 upper on chord, lower on polynomial, gain -0.014234 -0.014232 3.110780492729314e-06
+muses 2 7 upper on chord, lower on polynomial, gain 0.44252 0.448397 0.005877772975680697
+muses 9 4 upper on chord, lower on polynomial, gain -0.119538 -0.113409 0.006130082770909706
+muses 10 6 upper on chord, lower on polynomial, gain 0.743351 0.748103 0.0047532000685959344
+muses 10 9 upper on chord, lower on polynomial, gain 1.014597 1.017422 0.002826081712478146
+fog 3 2 upper on chord, lower on polynomial, gain 0.998368 0.998381 1.414771349907685e-05
+MUSES frame-share drift, min / median / max 0.6537102473498233 2.7251708886208283 4.522654556713799
+Percentile sensitivity, order by lower threshold
+rank37 [120, 25, 1] [94, 11, 1] [82, 14, 2] [76, 3, 1]
+original [120, 25, 1] [94, 11, 1] [82, 14, 2] [78, 5, 1]
+rank65 [120, 26, 1] [94, 13, 1] [82, 16, 2] [80, 6, 1]
+Scalar checks passed. No raw score reconstruction is implied.

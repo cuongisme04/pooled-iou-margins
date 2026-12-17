@@ -1,0 +1,16 @@
+Each observation has four pixels of each true class. Its correct counts
+$(a,b)$ give confusion rows $(a,4-a)$ and $(4-b,b)$, with unions
+$(8-b,8-a)$. Sum the two observations in each column before weighting.
+\begin{center}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Model & Group 1 & Group 2 & Group 3\\
+\midrule
+0 & $(4,3),(3,3)$ & $(3,1),(2,3)$ & $(1,1),(1,1)$\\
+1 & $(3,2),(2,2)$ & $(1,1),(0,1)$ & $(3,2),(2,3)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Use scales $(t_r)=(3,1,3,1)$ in class then product order and
+$E=\operatorname{diag}(1/8,1/8,1/32)$ for this exact calculation.

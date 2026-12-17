@@ -1,0 +1,15 @@
+Foggy Driving 3/1, original, bootstrap low, group lower, fixed-share witness 3.08290865 1.13136206 2.17943204 0.60159991
+Claim type / eligible / refuted / controls / additional / open
+Sign 141 53 79 7 2
+Positive margin 490 201 263 21 5
+Additional proofs by margin (0, 0.25, 0.5, 1, 2) 7 6 6 5 4 on 21 pairs
+S18: 5 equal-weight passes, 5 feasible reversals, retain per-image pooling.
+BDD100K 4/3, 1e-12 point units D=4095736409357 I=711940832396 P=1425032079551 H=1438325310781
+Best control I leaves one point open. P certifies it.
+Cap eligible refuted carried transfer centred TF TC fresh
+1.25 337 34 247 266 291 295 297 303
+1.50 337 54 247 249 278 278 279 283
+1.75 337 73 247 247 264 264 264 264
+2.00 337 86 247 247 247 247 247 247
+All 1348 247 988 1009 1080 1084 1087 1097
+Stored centring adds 71 to transfer with no loss. Retuned centring adds 3 to TF.

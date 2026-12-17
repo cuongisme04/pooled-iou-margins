@@ -1,0 +1,27 @@
+\subsection{Replay of the rounded certificates}\label{sec:rounded-demo}
+
+Using the same counts, the production code fits a quadratic at two and
+refits at the smallest factor with a witnessed loss after 20 bisections. In
+\texttt{example\_rounded}, run \mbox{\texttt{python3 -IB replay.py}}.
+An independent reader reconstructs the rounded rows, subtracts
+\eqref{eq:si-error}, checks \eqref{eq:si-psd} and compares the profile
+with the minimum of the polynomial over all eight corners of each
+tested box.
+
+The second fit proves a positive lead at the lower
+endpoint. At the next grid point, weights $(524288,524288,871795)$
+give a negative lead. By continuity,
+\[
+ 1743589/2^{20}<\rad<1743590/2^{20}.
+\]
+Run \mbox{\texttt{python3 -IB test\_replay.py}} to test rejection of altered
+proofs, including a diagonal that fails the matrix check.
+
+\paragraph{Authorised reconstruction.}
+For BDD100K 10/9, follow Section~\ref{sec:si-data} and keep the
+eligible images in the specified order. The accompanying
+\texttt{example\_rounded/README.md} gives the commands to check the
+ordered identifier and count digests, regenerate the two proofs and
+compare the weight digests. The package omits the individual benchmark
+counts and weights. Matching digests establish agreement with the saved
+inputs but cannot validate how predictions or labels were produced.

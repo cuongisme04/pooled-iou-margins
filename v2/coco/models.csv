@@ -1,0 +1,11 @@
+model,name,revision,score
+1,facebook/maskformer-swin-tiny-coco,347b42f4c1c918246faf1e295fe350df3e5d718f,60.397101223445965
+2,facebook/maskformer-swin-small-coco,59a9b8b7b90e1f887fde5a3746f1d0e434e5d6cf,61.36419098126043
+3,facebook/maskformer-swin-base-coco,bc86b5c95ffd99793dacbce4fb6d1cced132a284,63.640581465215156
+4,facebook/maskformer-swin-large-coco,9550d0b5a3ad5a330a0e72ebca1cf0af9536b97d,64.56860523955314
+5,facebook/mask2former-swin-tiny-coco-panoptic,df6b1142ff50c3276559d9d78f35f6a579c75a77,60.42196604229615
+6,facebook/mask2former-swin-small-coco-panoptic,823b60a9dddf1829580505654f6a00b306a65381,61.85383338489935
+7,facebook/mask2former-swin-base-coco-panoptic,8351ef9576a965d65196da91a5015dcaf6c6b5d2,62.748415821358215
+8,tue-mps/coco_panoptic_eomt_small_640_2x,10f5326794a8ce7e0e975791033ae1c13aec3767,59.661914910221896
+9,tue-mps/coco_panoptic_eomt_base_640_2x,1ac497947a2410fdb05279c5907c5209af37b9f1,63.75939897350011
+10,tue-mps/coco_panoptic_eomt_large_640,dcd130bed9b1ebda7041fd660fddb16f905b9c3b,68.13219132701991

@@ -1,0 +1,3 @@
+scope,safe,safe_pair,loss,loss_pair,linear_threshold,linear_pair,decision
+winner,2,10/1 10/2 10/3 10/4 10/5 10/6 10/7 10/8 10/9,,,2.03983009028,10/4,protect
+order,1.00476074219,5/1,1.00476169586,5/1,1.00476156487,5/1,loss

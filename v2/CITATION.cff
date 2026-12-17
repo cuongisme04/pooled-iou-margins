@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the software release you used and the accompanying study."
+type: software
+title: "Certifying Segmentation Performance Gains Under Benchmark Reweighting"
+authors:
+  - family-names: Tran
+    given-names: Trong Cuong
+  - family-names: Tran
+    given-names: Binh Minh
+version: "2.0.0"
+date-released: 2026-12-18
+repository-code: "https://github.com/cuongisme04/pooled-iou-margins"
+url: "https://github.com/cuongisme04/pooled-iou-margins/releases/tag/v2.0.0"
